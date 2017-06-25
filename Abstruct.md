@@ -1,0 +1,2 @@
+Definition: Writing is a like a composite key of an article, a novel or even an author. It contains the writer’s habit of choosing words, organizing the sentence and structuring the paragraph. It also includes the way in which the author design the story, the relationship between characters or even the scene.
+We will discuss two parts of writing style, the representative words and the relationship between characters. 
